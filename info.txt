@@ -1,0 +1,3 @@
+ cd "c:\Users\Pawan\OneDrive\Desktop\Emotion-Music-Recommendation-main\Emotion-Music-Recommendation-main" && pip install -r requirements.txt 
+ cd "c:\Users\Pawan\OneDrive\Desktop\Emotion-Music-Recommendation-main\Emotion-Music-Recommendation-main" && python app.py 
+ cd "c:\Users\Pawan\OneDrive\Desktop\Emotion-Music-Recommendation-main\Emotion-Music-Recommendation-main" && .\.venv\Scripts\activate 

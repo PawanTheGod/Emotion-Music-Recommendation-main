@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emotion-Based Music Recommendation System</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.1.0/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.1.0/dist/theme/white.css">
+  <style>
+    :root {
+      --main-color: #6a1b9a;
+      --accent-color: #9c27b0;
+      --text-color: #333;
+      --light-bg: #f5f5f5;
+    }
+    
+    .reveal h1, .reveal h2, .reveal h3 {
+      color: var(--main-color);
+      font-family: 'Montserrat', sans-serif;
+    }
+    
+    .reveal p, .reveal li {
+      color: var(--text-color);
+      font-family: 'Poppins', sans-serif;
+    }
+    
+    .card {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      padding: 20px;
+      margin: 15px;
+    }
+    
+    .flex-container {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+    }
+    
+    .feature-card {
+      width: 45%;
+      min-width: 300px;
+      margin-bottom: 20px;
+    }
+    
+    .highlight {
+      color: var(--accent-color);
+      font-weight: bold;
+    }
+    
+    .architecture-img {
+      max-width: 80%;
+      margin: 0 auto;
+      display: block;
+    }
+    
+    .emotion-badge {
+      display: inline-block;
+      padding: 5px 10px;
+      border-radius: 20px;
+      background-color: var(--accent-color);
+      color: white;
+      font-size: 0.8em;
+      margin: 5px;
+    }
+  </style>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+      <!-- Title Slide -->
+      <section>
+        <h1>Emotion-Based Music Recommendation System</h1>
+        <h3>Using Facial Expression Analysis</h3>
+        <p>An intelligent system that recommends music based on your emotional state</p>
+      </section>
+
+      <!-- Overview Slide -->
+      <section>
+        <h2>Project Overview</h2>
+        <div class="card">
+          <p>This system uses computer vision and machine learning to:</p>
+          <ul>
+            <li>Detect faces in real-time video</li>
+            <li>Analyze facial expressions to determine emotions</li>
+            <li>Recommend music that matches the detected emotion</li>
+            <li>Track emotion history and music preferences over time</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Key Features Slide -->
+      <section>
+        <h2>Key Features</h2>
+        <div class="flex-container">
+          <div class="feature-card card">
+            <h3>Real-time Detection</h3>
+            <p>Continuous emotion detection through webcam feed with multi-threaded processing for optimal performance</p>
+          </div>
+          <div class="feature-card card">
+            <h3>Emotion Analysis</h3>
+            <p>CNN model trained on FER2013 dataset to recognize 7 distinct emotions with high accuracy</p>
+          </div>
+          <div class="feature-card card">
+            <h3>Music Recommendations</h3>
+            <p>Curated song recommendations from Spotify based on detected emotional state</p>
+          </div>
+          <div class="feature-card card">
+            <h3>History Tracking</h3>
+            <p>Database integration to store emotion history and song recommendations for analysis</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Technical Architecture Slide -->
+      <section>
+        <h2>System Architecture</h2>
+        <img src="../static/images/system_architecture.svg" alt="System Architecture Diagram" class="architecture-img">
+      </section>
+
+      <!-- UI Improvements Slide -->
+      <section>
+        <h2>Modern User Interface</h2>
+        <div class="card">
+          <p>The updated UI features:</p>
+          <ul>
+            <li>Responsive card-based layout</li>
+            <li>Real-time emotion indicators</li>
+            <li>Interactive music player</li>
+            <li>Emotion history visualization</li>
+            <li>Clean, modern aesthetic with animations</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Database Integration Slide -->
+      <section>
+        <h2>Database Integration</h2>
+        <div class="card">
+          <p>The new SQLite database tracks:</p>
+          <ul>
+            <li>Detected emotions with timestamps</li>
+            <li>Song recommendations linked to emotions</li>
+            <li>User sessions for continuous analysis</li>
+            <li>Emotion statistics for pattern recognition</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Emotion Recognition Slide -->
+      <section>
+        <h2>Emotion Recognition</h2>
+        <div class="card">
+          <p>Our system can detect 7 distinct emotions:</p>
+          <div style="text-align: center;">
+            <span class="emotion-badge">Happy</span>
+            <span class="emotion-badge">Sad</span>
+            <span class="emotion-badge">Angry</span>
+            <span class="emotion-badge">Fearful</span>
+            <span class="emotion-badge">Disgusted</span>
+            <span class="emotion-badge">Surprised</span>
+            <span class="emotion-badge">Neutral</span>
+          </div>
+          <p>Each emotion triggers a unique set of music recommendations to match your mood.</p>
+        </div>
+      </section>
+
+      <!-- Future Directions Slide -->
+      <section>
+        <h2>Future Directions</h2>
+        <div class="card">
+          <ul>
+            <li>Client-side processing for improved deployment</li>
+            <li>Enhanced recommendation algorithms with user feedback</li>
+            <li>Integration with additional music streaming services</li>
+            <li>Mobile application development</li>
+            <li>Advanced emotion analytics and pattern recognition</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Thank You Slide -->
+      <section>
+        <h1>Thank You!</h1>
+        <p>Emotion-Based Music Recommendation System</p>
+        <p><small>A project combining computer vision, machine learning, and music recommendation</small></p>
+      </section>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.1.0/dist/reveal.js"></script>
+  <script>
+    Reveal.initialize({
+      controls: true,
+      progress: true,
+      center: true,
+      hash: true,
+      transition: 'slide'
+    });
+  </script>
+</body>
+</html>
